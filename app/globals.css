@@ -1,26 +1,70 @@
 @import "tailwindcss";
 
+@import "bootstrap-icons/font/bootstrap-icons.css";
+@import 'remixicon/fonts/remixicon.css';
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --prim-color:#4B70F5;
+  --prim-light: #a9baf989;
+
+  --white-color: #fff;
+  --black-color: #000;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+*{
+  scroll-behavior: smooth;
+}
+.Unbounded{
+  font-family: var(--Unbounded);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Hero overlay */
+/* .hero-wrap::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); 
+  z-index: 5;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.hero-swiper {
+  height: 100%; 
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: white; 
+  z-index: 50; 
+}
+
+.swiper-button-disabled {
+  opacity: 0.3;
+} */
+
+.category-wrap:hover img{
+  transform: scale(1.1);
+}
+.ctg-swiper{
+  padding: 3px 10px !important;
+}
+
+.deal-swiper{
+  padding: 30px 0 !important;
+}
+
+.deals-wrap{
+  background-image: url(../public/promotional-banner-img2.png);
+  background-position: right center;
+  background-size: cover;
+}
+
+.product-wrap img{
+  transition: var(--transition-regular);
+}
+.product-wrap:hover img{
+  transform: scale(1.1);
+  transition-duration: 0.1s;
 }
